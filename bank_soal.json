@@ -16393,7 +16393,7 @@
   "Bagaimana dampak buruk terhadap waktu kerja jika arsip toko tidak teratur?": "Waktu pencarian dokumen menjadi lebih lama",
   "Semua catatan atau dokumen yang berkaitan dengan toko harus dicetak atau ditulis terlebih dahulu sebelum diarsip secara rutin sesuai periodenya.": "True",
   "Dalam proses packing untuk Item Frozen, Chiller, dan Beanspot, tindakan yang dilakukan setelah membungkus pesanan item fresh food dengan menggunakan plastik, yaitu...": "Memasukkan pesanan ke dalam paper bag",
-  "Prosedur packaging pesanan dengan jumlah paper bag lebih dari satu yaitu: 1) Siapkan 2 paper bag. 2) Siapkan pesanan yang telah dipicking/discan via APO dan lengkap. 3) Masukkan produk food ke dalam paper bag utama dengan urutan yang berat di bawah (contoh: air mineral 1500mL, dll.) kemudian diikuti dengan produk ringan. 4) Tata produk dalam kemasan dengan rapi. 5) Lipat ujung paper bag. 6) Straples paper bag beserta struk pesanan konsumen. 7) Isi keterangan Alfagift Notes pada paper bag. 8) Pesanan siap dikirimkan.": "False",
+  "Prosedur packaging pesanan dengan jumlah paper bag lebih dari satu yaitu: 1) Siapkan 2 paper bag. 2) Siapkan pesanan yang telah dipicking/discan via APO dan lengkap. 3) Masukkan produk food ke dalam paper bag utama dengan urutan yang berat di bawah (contoh: air mineral 1500mL, dll.) kemudian diikuti dengan produk ringan. 4) Tata produk dalam kemasan dengan rapi. 5) Lipat ujung paper bag. 6) Straples paper bag beserta struk pesanan konsumen. 7) Isi keterangan Alfagift Notes pada paper bag. 8) Pesanan siap dikirimkan.": "True",
   "3 equipment utama dalam pengiriman item food yang dingin, seperti ice cream, nugget, dan juga item fresh food, yaitu...": "Ice gel/thermal pack, cooler box, plastik fresh",
   "Di bawah ini yang termasuk dalam ruang lingkup penanganan pesanan online, kecuali...": [
     "Memisahkan barang transaksi tunai dan transaksi online",
@@ -16701,7 +16701,7 @@
   "Bagaimana pengurutan dokumen atau catatan toko yang diarsipkan?": "Berdasarkan tanggal secara urut naik, sehingga dokumen terbaru atau nomor terbesar berada di bagian paling atas",
   "Apa yang dimaksud dengan pengurutan dokumen secara urut naik?": "Dokumen terbaru atau nomor terbesar berada di bagian paling atas",
   "Saat melakukan proses retur transaksi jika harga barang pengganti lebih rendah, personil toko wajib mengarahkan konsumen untuk ...": "menambah nominal barang belanjaan",
-  "Karyawan wajib memastikan presensi masuk dan keluar (in dan out) berhasil dilakukan dalam jangka waktu maksimal 4 hari tersimpan, dengan melihat menu …. (slide 39)": "Rekap presensi – Riwayat presensi",
+  "Karyawan wajib memastikan presensi masuk dan keluar (in dan out) berhasil dilakukan dalam jangka waktu maksimal 4 hari tersimpan, dengan melihat menu …. (slide 39)": "Riwayat presensi",
   "Aplikasi Human Capital dapat diakses melalui HP pribadi karyawan ataupun melalui komputer/laptop. Hal yang membedakan kedua device tersebut adalah pada HP pribadi, selain menginput NIK dan PIN, karyawan juga perlu menginput kode …": "OTP",
   "Berikut ini yang tidak termasuk menu yang ada di aplikasi Human Capital yaitu …": [
     "Alfashare",
